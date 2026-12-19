@@ -33,7 +33,7 @@ Built on [Freefall](https://github.com/walidboulanouar/freefall) by Walid Boulan
 You need macOS 14 or later, Python 3.11 or later, the Command Line Tools (`xcode-select --install`, no Xcode needed), and an [Anthropic API key](https://console.anthropic.com/settings/keys).
 
 ```bash
-git clone https://github.com/YashArvind1/jarvis-mac && cd jarvis-mac
+git clone https://github.com/yasharvind12345/jarvis-mac && cd jarvis-mac
 make app                       # Python brain in .venv + the macOS app, one command
 open app/build/Freefall.app    # shows up as "Jarvis"
 ```
